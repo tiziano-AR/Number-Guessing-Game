@@ -2,6 +2,10 @@
 
 A simple command-line Number Guessing Game built in Python. The computer randomly picks a number between 1 and 100, and the player tries to guess it before running out of attempts based on the chosen difficulty level.
 
+# Project Page
+
+https://roadmap.sh/projects/number-guessing-game
+
 ## Features
 - Random number generation between 1 and 100
 - Three difficulty levels: Easy (15 attempts), Medium (10 attempts), Hard (5 attempts)
